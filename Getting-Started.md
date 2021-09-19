@@ -104,7 +104,30 @@ This can take a while depending on the speed of your internet and will download 
 npm run start:dev
 ```
 
-This will build and run the server in development mode. Anytime it detects changes to source code it will automatically reload the server. The first time this is run it will load some test data into the database, so it might take a little while to start properly. It should look something like;
+This will build and run the server in development mode. Anytime it detects changes to source code it will automatically reload the server. The first time this is run it will load some test data into the database, so it might take a little while to start properly.
+
+```bash
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [NestFactory] Starting Nest application...
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] HttpModule dependencies initialized +16ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] JwtModule dependencies initialized +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] ConfigHostModule dependencies initialized +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] AppModule dependencies initialized +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] PersonModule dependencies initialized +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] ConfigModule dependencies initialized +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [InstanceLoader] AuthenticationModule dependencies initialized +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RoutesResolver] AppController {}: +2ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RouterExplorer] Mapped {, GET} route +1ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RoutesResolver] AuthenticationController {/authentication}: +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RoutesResolver] PersonController {/person}: +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RouterExplorer] Mapped {/person/query, GET} route +1ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RouterExplorer] Mapped {/person/:id, GET} route +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [RouterExplorer] Mapped {/person, POST} route +0ms
+[Nest] 9832   - 09/19/2021, 8:01:02 PM   [PersonService] findAll pageNumber = undefined, nameCriteria = null
+[Nest] 9832   - 09/19/2021, 8:01:03 PM   [NestApplication] Nest application successfully started +1164ms
+[Nest] 9832   - 09/19/2021, 8:01:05 PM   [PersonService] Parsed and created 3000 Person documents
+```
+
+
 
 
 
@@ -131,8 +154,4 @@ npm run start
 This will start a "webpack" server for ReactJS development that automatically launches a web browser pointing at the first page of the application.
 
 
-
-## Deploy to Firebase in the Cloud
-
-TODO...
 
