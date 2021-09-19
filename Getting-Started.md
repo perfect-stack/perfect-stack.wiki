@@ -76,7 +76,23 @@ firebase login
 
 ## Build & Run the server Locally
 
+You need to edit the "perfect-stack/server/.firebaserc" file and change the change the "projects" "default" value to be the name of your project. It should look something like the following;
+
+```ts
+{
+  "projects": {
+    "default": "perfect-stack-demo-or-whatever-you-called-your-project"
+  }
+}
+```
+
+
+
 1. From your command line terminal window cd into the "perfect-stack/server" directory
+
+
+
+
 
 2. Install all of the server node packages with
 
