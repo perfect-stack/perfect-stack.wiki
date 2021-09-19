@@ -1,16 +1,17 @@
-# Developer Build
+These are the instructions for how to clone the perfect-stack codebase and get started by running it locally and then how to deploy it into the Google Cloud platform.
 
-## Prerequisites
+
+# Prerequisites
 * Install [NodeJS](https://nodejs.org/en/) NodeJS 14.7.x - the "LTS" version
 * Your favourite IDE e.g. IntelliJ IDEA, Visual Code Studio, or Sublime text editor
 
 
-## Clone the Project
+# Clone the Project
 
 git clone git@github.com:perfect-stack/perfect-stack.git
 
 
-## Create your Firebase Project
+# Create your Firebase Project
 
 The current codebase is based on using Firebase.
 * Firebase Hosting - for web serving the ReactJS application files
@@ -73,7 +74,7 @@ firebase login
 ```
 
 
-## Build & Run the server
+# Build & Run the server Locally
 
 1. From your command line terminal window cd into the "perfect-stack/server" directory
 
@@ -92,7 +93,7 @@ This will build and run the server in development mode. Anytime it detects chang
 4. Test the server. The server is a REST API server listening on port 3080
 
 
-## Build & Run the client
+# Build & Run the client Locally
 
 1. From your command line terminal window cd into the "perfect-stack/client" directory
 
@@ -108,7 +109,7 @@ This will start a "webpack" server for ReactJS development that automatically la
 
 
 
-# Google Firebase Setup & Deploy
+# Deploy to Firebase in the Cloud
 
 TODO...
 
