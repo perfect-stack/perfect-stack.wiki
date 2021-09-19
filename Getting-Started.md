@@ -10,6 +10,69 @@
 git clone git@github.com:perfect-stack/perfect-stack.git
 
 
+## Create your Firebase Project
+
+The current codebase is based on using Firebase.
+* Firebase Hosting - for web serving the ReactJS application files
+* Firebase Functions - for running the NestJS API layers
+* Firebase Firestore - for persisting the data in a NoSQL database
+
+Other architectures including other cloud providers and also a relational database approach are planned in the future, but for now the easiest way to run the code is to setup a Firebase project. With no relational database or Docker containers Firebase is an extremely cheap way to run an application with a generous free tier. 
+
+ 
+Create an account and login to Firebase console [https://console.firebase.google.com/](https://console.firebase.google.com/)
+
+Create a Firebase project. You can call it anything but for this example it has been called "perfect-stack-demo". Since Firebase names have to be globally unique you may find that Firebase appends a few random letters to whatever name you choose.
+
+From project page of the Firebase project you now need to "Add an app to get started". Click on the button with the </> symbol to add a web application.
+
+You can call the web application the same name as the project, or something different if you want. 
+
+Check the checkbox to "Also setup Firebase Hosting for this app"
+
+**Add firebase SDK**. Now it will give you some instructions of how to use npm to setup the Firebase SDK. This has already be done in the perfect-stack code, you just need to convert the following values from their example into the .env file in the perfect-stack client directory.
+
+```ts
+const firebaseConfig = {
+  apiKey: "AIzaSyBx9GKGHbH8SLma0CjtlEszdDRXqg0AIGk",
+  authDomain: "perfect-stack-demo.firebaseapp.com",
+  projectId: "perfect-stack-demo",
+  storageBucket: "perfect-stack-demo.appspot.com",
+  messagingSenderId: "460175115907",
+  appId: "1:460175115907:web:2bf054755793cc90f87db6",
+  measurementId: "G-6YHKVE0WMX"
+};
+```
+
+The .env file in the perfect-stack client directory needs to look like this; 
+
+```Java Properties
+REACT_APP_API_KEY=AIzaSyBx9GKGHbH8SLma0CjtlEszdDRXqg0AIGk
+REACT_APP_AUTH_DOMAIN=perfect-stack-demo.firebaseapp.com
+REACT_APP_PROJECT_ID=perfect-stack-demo
+REACT_APP_STORAGE_BUCKET=perfect-stack-demo.appspot.com
+REACT_APP_MESSAGING_SENDER_ID=460175115907
+REACT_APP_APP_ID=1:460175115907:web:2bf054755793cc90f87db6
+```
+
+
+Click next to continue
+
+**Install the Firebase CLI tools**. These are what you will use to deploy the perfect-stack web application up into Firebase hosting.
+
+```bash
+npm install -g firebase-tools
+```
+
+**Deploy to Firebase Hosting**. These are some hints and instructions about what to do next. Firebase init has already been done in the perfect-stack codebase so you don't need to do that and the firebase deploy step is included in the next set of instructions.
+
+It's a good idea to do a "firebase login" at this point just to make sure everything it working so far. This will popup your default browser and prompt you through a login process. You need to do this in order to deploy the application into Firebase.
+
+```bash
+firebase login
+```
+
+
 ## Build & Run the server
 
 1. From your command line terminal window cd into the "perfect-stack/server" directory
