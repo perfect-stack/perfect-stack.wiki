@@ -87,11 +87,7 @@ You need to edit the "perfect-stack/server/.firebaserc" file and change the chan
 ```
 
 
-
 1. From your command line terminal window cd into the "perfect-stack/server" directory
-
-
-
 
 
 2. Install all of the server node packages with
@@ -108,7 +104,10 @@ This can take a while depending on the speed of your internet and will download 
 npm run start:dev
 ```
 
-This will build and run the server in development mode. Anytime it detects changes to source code it will automatically reload the server.
+This will build and run the server in development mode. Anytime it detects changes to source code it will automatically reload the server. The first time this is run it will load some test data into the database, so it might take a little while to start properly. It should look something like;
+
+
+
 
 4. Test the server. The server is a REST API server listening on port 3080
 
